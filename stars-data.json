@@ -160,7 +160,7 @@
                   {
                       "full_name":  "Ikaros-521/AI-Vtuber",
                       "category":  "ai",
-                      "note":  "基於人工智能的虛擬主播（AI Vtuber）開源解決方案，整合語音識別、LLM 聊天響應、聲音複製與文字轉語音（TTS）功能。",
+                      "note":  "基於人工智慧的虛擬主播（AI Vtuber）開源解決方案，整合語音辨識、LLM 聊天響應、聲音複製與文字轉語音（TTS）功能。",
                       "is_classified":  true,
                       "description":  "AI Vtuber是一个由 【ChatterBot/ChatGPT/claude/langchain/chatglm/text-gen-webui/闻达/千问/kimi/ollama】 驱动的虚拟主播【Live2D/UE/xuniren】，可以在 【Bilibili/抖音/快手/微信视频号/拼多多/斗鱼/YouTube/twitch/TikTok】 直播中与观众实时互动 或 直接在本地进行聊天。它使用TTS技术【edge-tts/VITS/elevenlabs/bark/bert-vits2/睿声】生成回答并可以选择【so-vits-svc/DDSP-SVC】变声；指令协同SD画图。",
                       "stars":  4668,
@@ -176,7 +176,7 @@
                   {
                       "full_name":  "LYiHub/OpenClaw-AWD-Arena",
                       "category":  "ai",
-                      "note":  "針對網路安全攻防對抗（AWD, Attack With Defence）競賽所設計的線上線下自動化平台與演練靶場環境。",
+                      "note":  "自動化的攻防對抗（AWD, Attack With Defence）平台，由大型語言模型（LLM）驅動的 AI 代理（agent）在其中即時對抗。",
                       "is_classified":  true,
                       "description":  "An automated Attack-with-Defense platform where LLM-powered agents compete in real-time.",
                       "stars":  330,
@@ -240,7 +240,7 @@
                   {
                       "full_name":  "caddyserver/caddy",
                       "category":  "vpn",
-                      "note":  "使用 Go 語言編寫的現代化、開源網頁伺服器，預設自動申請與配置 HTTPS（Let\u0027s Encrypt），具備極簡的配置文件。",
+                      "note":  "使用 Go 語言編寫的現代化、開源網頁伺服器，預設自動申請與配置 HTTPS（Let\u0027s Encrypt），具備極簡的設定檔。",
                       "is_classified":  true,
                       "description":  "Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS",
                       "stars":  80046,
@@ -336,7 +336,7 @@
                   {
                       "full_name":  "2dust/v2rayN",
                       "category":  "vpn",
-                      "note":  "Windows 平台上最主流的網路代理客戶端之一，支援 V2Ray（VMess/VLESS）、Xray、Trojan、Shadowsocks 等核心與多種協定。",
+                      "note":  "跨平台（Windows、Linux、macOS）的代理客戶端圖形介面，支援 Xray、sing-box 等核心與多種協定。",
                       "is_classified":  true,
                       "description":  "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
                       "stars":  122265,
@@ -416,7 +416,7 @@
                   {
                       "full_name":  "ultraworkers/claw-code",
                       "category":  "ai",
-                      "note":  "非官方的 Claude Code 命令列 AI 編碼代理（Coding Agent）Rust 重新實作專案，由社群（含 AI 代理本身）持續開發維護，提供相容的 CLI 操作體驗。",
+                      "note":  "由 AI 代理自動開發與維護的 Rust 專案；README 自稱不是正式的生產專案，而是較像博物館展品。",
                       "is_classified":  true,
                       "description":  "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
                       "stars":  194630,
@@ -512,7 +512,7 @@
                   {
                       "full_name":  "denoland/deno",
                       "category":  "devtool",
-                      "note":  "新一代 JavaScript 和 TypeScript 執行環境（Runtime），由 Node.js 創始人打造，內建安全沙箱、TypeScript 支持及現代網頁標準。",
+                      "note":  "新一代 JavaScript 和 TypeScript 執行環境（Runtime），由 Node.js 創始人打造，內建安全沙箱、TypeScript 支援及現代網頁標準。",
                       "is_classified":  true,
                       "description":  "A modern runtime for JavaScript and TypeScript.",
                       "stars":  109132,
@@ -560,7 +560,7 @@
                   {
                       "full_name":  "protocolbuffers/protobuf",
                       "category":  "devtool",
-                      "note":  "Google 開源的 Protocol Buffers，一種語言無關、平台無關、可擴展的結構化數據序列化機制，常用於高效能 RPC 通訊。",
+                      "note":  "Google 開源的 Protocol Buffers，一種語言無關、平台無關、可擴展的結構化資料序列化機制，常用於高效能 RPC 通訊。",
                       "is_classified":  true,
                       "description":  "Protocol Buffers - Google\u0027s data interchange format",
                       "stars":  72214,
@@ -592,7 +592,7 @@
                   {
                       "full_name":  "Remember-the-past/douyin_proto",
                       "category":  "twitch",
-                      "note":  "針對抖音（Douyin）客戶端/網頁端特定網路傳輸協定、數據結構（Protobuf）與加密解析的開源研究專案。",
+                      "note":  "針對抖音（Douyin）客戶端/網頁端特定網路傳輸協定、資料結構（Protobuf）與加密解析的開源研究專案。",
                       "is_classified":  true,
                       "description":  "抖音直播proto",
                       "stars":  123,
@@ -607,8 +607,8 @@
                   },
                   {
                       "full_name":  "larsenwork/larsenwork.github.io",
-                      "category":  "devtool",
-                      "note":  "個人技術部落格與設計排版系統的原始碼，包含字型最佳化與前端排版技術分享。",
+                      "category":  "misc",
+                      "note":  "個人網站的原始碼，以 Nuxt.js 建置。",
                       "is_classified":  true,
                       "description":  "My webpage",
                       "stars":  133,
@@ -640,7 +640,7 @@
                   {
                       "full_name":  "ZLMediaKit/ZLMediaKit",
                       "category":  "media",
-                      "note":  "輕量級、工業級、極致效能的開源流媒體伺服器框架，支援 RTSP、RTMP、HLS、HTTP-FLV、WebRTC、SRT 等全協定。",
+                      "note":  "輕量級、工業級、極致效能的開源串流媒體伺服器框架，支援 RTSP、RTMP、HLS、HTTP-FLV、WebRTC、SRT 等全協定。",
                       "is_classified":  true,
                       "description":  "WebRTC/RTSP/RTMP/HTTP/HLS/HTTP-FLV/WebSocket-FLV/HTTP-TS/HTTP-fMP4/WebSocket-TS/WebSocket-fMP4/GB28181/SRT/STUN/TURN server and client framework based on C++11",
                       "stars":  17774,
@@ -656,7 +656,7 @@
                   {
                       "full_name":  "ireader/media-server",
                       "category":  "media",
-                      "note":  "一組用 C/C++ 編寫的流媒體網路協定與封裝函式庫，包含 MP4、FLV、TS、MPEG-TS、RTMP、RTSP 等底層處理。",
+                      "note":  "一組用 C/C++ 編寫的串流媒體網路協定與封裝函式庫，包含 MP4、FLV、TS、MPEG-TS、RTMP、RTSP 等底層處理。",
                       "is_classified":  true,
                       "description":  "RTSP/RTP/RTMP/FLV/HLS/MPEG-TS/MPEG-PS/MPEG-DASH/MP4/fMP4/MKV/WebM",
                       "stars":  3534,
@@ -704,7 +704,7 @@
                   {
                       "full_name":  "saermart/DouyinLiveWebFetcher",
                       "category":  "twitch",
-                      "note":  "用於抓取、分析抖音（Douyin）直播間即時數據、彈幕資訊、觀眾名單或直播串流網址的自動化工具。",
+                      "note":  "用於抓取、分析抖音（Douyin）直播間即時資料、彈幕資訊、觀眾名單或直播串流網址的自動化工具。",
                       "is_classified":  true,
                       "description":  "抖音直播间网页版的弹幕数据抓取（2025最新版本）",
                       "stars":  1916,
@@ -720,7 +720,7 @@
                   {
                       "full_name":  "cloudflare/cloudflared",
                       "category":  "vpn",
-                      "note":  "Cloudflare Tunnel（原名 Argo Tunnel）的核心守護程序，可安全地將本地伺服器連接到 Cloudflare 網路，免去公開埠號的風險。",
+                      "note":  "Cloudflare Tunnel（原名 Argo Tunnel）的核心常駐程式，可安全地將本地伺服器連接到 Cloudflare 網路，免去公開埠號的風險。",
                       "is_classified":  true,
                       "description":  "Cloudflare Tunnel client",
                       "stars":  16952,
@@ -736,7 +736,7 @@
                   {
                       "full_name":  "KickEngineering/KickDevDocs",
                       "category":  "twitch",
-                      "note":  "新興直播平台 Kick 的官方開發者技術文檔，包含 API、Webhook 與聊天室通訊協定的介面說明。",
+                      "note":  "新興直播平台 Kick 的官方開發者技術文件，包含 API、Webhook 與聊天室通訊協定的介面說明。",
                       "is_classified":  true,
                       "description":  "Developer documentation for the Kick Dev API",
                       "stars":  157,
@@ -784,7 +784,7 @@
                   {
                       "full_name":  "jonssonyan/h-ui",
                       "category":  "vpn",
-                      "note":  "基於 Xray 核心的開源 Web 網路代理多用戶管理面板（基於 v2ray-ui/x-ui 修改而來的增強版）。",
+                      "note":  "Hysteria2 專用的輕量 Web 管理面板（h-ui），可監控系統與 Hysteria2 狀態、限制使用者流量與同時在線裝置數，並管理 Hysteria2 設定、版本與連接埠跳躍（port hopping）。",
                       "is_classified":  true,
                       "description":  "Just the panel for Hysteria2 / 仅仅是 Hysteria2 的面板",
                       "stars":  2466,
@@ -816,7 +816,7 @@
                   {
                       "full_name":  "quickjs-zh/QuickJS",
                       "category":  "devtool",
-                      "note":  "由傳奇程式設計師 Fabrice Bellard 開發的超輕量、可嵌入 JavaScript 引擎 QuickJS 的中文維護與翻譯文檔。",
+                      "note":  "由傳奇程式設計師 Fabrice Bellard 開發的超輕量、可嵌入 JavaScript 引擎 QuickJS 的中文維護與翻譯文件。",
                       "is_classified":  true,
                       "description":  "QuickJS是一个小型并且可嵌入的Javascript引擎，它支持ES2020规范，包括模块，异步生成器和代理器。",
                       "stars":  3522,
@@ -912,7 +912,7 @@
                   {
                       "full_name":  "MHSanaei/3x-ui",
                       "category":  "vpn",
-                      "note":  "目前主流的 Xray/V2Ray 多用戶 Web 管理面板之一，支援多種先進的代理協定、流量統計、用戶限制與自動證書申請。",
+                      "note":  "目前主流的 Xray/V2Ray 多使用者 Web 管理面板之一，支援多種先進的代理協定、流量統計、使用者限制與自動證書申請。",
                       "is_classified":  true,
                       "description":  "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG) ",
                       "stars":  51325,
@@ -992,7 +992,7 @@
                   {
                       "full_name":  "OpenVPN/openvpn",
                       "category":  "vpn",
-                      "note":  "經典且被廣泛信賴的開源虛擬私人網路（VPN）守護程序與協定實現。",
+                      "note":  "經典且被廣泛信賴的開源虛擬私人網路（VPN）常駐程式與協定實現。",
                       "is_classified":  true,
                       "description":  "OpenVPN  is  an open source VPN daemon",
                       "stars":  14920,
@@ -1024,7 +1024,7 @@
                   {
                       "full_name":  "MustardChef/WSABuilds",
                       "category":  "winopt",
-                      "note":  "集成了 Magisk（Root）、Google Apps (GApps) 且移除了追蹤組件的 Windows Subsystem for Android (WSA) 預編譯安裝包。",
+                      "note":  "整合了 Magisk（Root）、Google Apps (GApps) 且移除了追蹤組件的 Windows Subsystem for Android (WSA) 預編譯安裝包。",
                       "is_classified":  true,
                       "description":  "Run Windows Subsystem For Android on your Windows 10 and Windows 11 PC using prebuilt binaries with Google Play Store (MindTheGapps) and/or Magisk or KernelSU (root solutions) built in. ",
                       "stars":  19291,
@@ -1040,7 +1040,7 @@
                   {
                       "full_name":  "wangshub/Douyin-Bot",
                       "category":  "twitch",
-                      "note":  "基於 Python 的抖音自動化操控機器人，透過 ADB 控制手機實現自動滑動、面部識別、自動點讚等功能。",
+                      "note":  "基於 Python 的抖音自動化操控機器人，透過 ADB 控制手機實現自動滑動、面部辨識、自動按讚等功能。",
                       "is_classified":  true,
                       "description":  "😍 Python 抖音机器人，论如何在抖音上找到漂亮小姐姐？ ",
                       "stars":  9657,
@@ -1056,7 +1056,7 @@
                   {
                       "full_name":  "Johnserf-Seed/TikTokDownload",
                       "category":  "twitch",
-                      "note":  "用 Python 編寫的抖音/TikTok 視頻與圖片素材無浮水印批量下載工具，支援用戶主頁、單個視頻、音樂原聲。",
+                      "note":  "用 Python 編寫的抖音/TikTok 影片與圖片素材無浮水印批量下載工具，支援使用者主頁、單個影片、音樂原聲。",
                       "is_classified":  true,
                       "description":  "抖音去水印批量下载用户主页作品、喜欢、收藏、图文、音频",
                       "stars":  8915,
@@ -1072,7 +1072,7 @@
                   {
                       "full_name":  "Evil0ctal/Douyin_TikTok_Download_API",
                       "category":  "twitch",
-                      "note":  "高效能的異步抖音/TikTok 數據解析與無浮水印下載 API，支援 Web 介面展示，易於整合至其他應用。",
+                      "note":  "高效能的非同步抖音/TikTok 資料解析與無浮水印下載 API，支援 Web 介面展示，易於整合至其他應用。",
                       "is_classified":  true,
                       "description":  "🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker 一键部署。| Self-hosted TikTok \u0026 Douyin scraper and no-watermark video downloader — async REST API, MCP server for AI agents, CLI and web console, plus offline speech-to-text for downloaded videos. Self-healing identity pool, PostgreSQL archive, one docker compose up.",
                       "stars":  21773,
@@ -1104,7 +1104,7 @@
                   {
                       "full_name":  "cheat-engine/cheat-engine",
                       "category":  "devtool",
-                      "note":  "知名且強大的開源遊戲修改與記憶體除錯工具（Cheat Engine），常用於分析遊戲數據與記憶體結構。",
+                      "note":  "知名且強大的開源遊戲修改與記憶體除錯工具（Cheat Engine），常用於分析遊戲資料與記憶體結構。",
                       "is_classified":  true,
                       "description":  "Cheat Engine. A development environment focused on modding",
                       "stars":  19577,
@@ -1120,7 +1120,7 @@
                   {
                       "full_name":  "Tkd-Alex/Twitch-Channel-Points-Miner-v2",
                       "category":  "twitch",
-                      "note":  "自動化腳本，用於在背景背景全自動觀看並賺取 Twitch 直播間的「頻道積分」，支援多帳號與自動參與預測。",
+                      "note":  "自動化腳本，用於在背景全自動觀看並賺取 Twitch 直播間的「頻道積分」，支援多帳號與自動參與預測。",
                       "is_classified":  true,
                       "description":  "A simple script that will watch a stream for you and earn the channel points.",
                       "stars":  1276,
@@ -1312,7 +1312,7 @@
                   {
                       "full_name":  "coqui-ai/TTS",
                       "category":  "ai",
-                      "note":  "高級深度學習文字轉語音（TTS）框架與工具，包含多種高質量的預訓練語音生成與複製模型。",
+                      "note":  "高級深度學習文字轉語音（TTS）框架與工具，包含多種高品質的預訓練語音生成與複製模型。",
                       "is_classified":  true,
                       "description":  "🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production",
                       "stars":  46321,
@@ -1424,7 +1424,7 @@
                   {
                       "full_name":  "exeldro/obs-shaderfilter",
                       "category":  "obs",
-                      "note":  "OBS Studio 的強大外掛，允許用戶將自訂的 HLSL 著色器（Shader）直接作為濾鏡套用到任何畫面來源。",
+                      "note":  "OBS Studio 的強大外掛，允許使用者將自訂的 HLSL 著色器（Shader）直接作為濾鏡套用到任何畫面來源。",
                       "is_classified":  true,
                       "description":  "OBS Studio filter for applying an arbitrary shader to a source.",
                       "stars":  846,
@@ -1488,7 +1488,7 @@
                   {
                       "full_name":  "KenneyNL/Adobe-Alternatives",
                       "category":  "learn",
-                      "note":  "精心整理並列出各款 Adobe 旗下付費商業軟體（如 Photoshop、Premiere 等）之高質量免費及開源替代品的清單。",
+                      "note":  "精心整理並列出各款 Adobe 旗下付費商業軟體（如 Photoshop、Premiere 等）之高品質免費及開源替代品的清單。",
                       "is_classified":  true,
                       "description":  "A list of alternatives for Adobe software",
                       "stars":  10049,
@@ -1568,7 +1568,7 @@
                   {
                       "full_name":  "bhamrick/multitwitch",
                       "category":  "twitch",
-                      "note":  "MultiTwitch 服務的開源代碼，可讓用戶在同一個網頁視窗內自訂、排版並同時收看多路 Twitch 直播。",
+                      "note":  "MultiTwitch 服務的開源程式碼，可讓使用者在同一個網頁視窗內自訂、排版並同時收看多路 Twitch 直播。",
                       "is_classified":  true,
                       "description":  "Multiple twitch streams on one page",
                       "stars":  629,
@@ -1664,7 +1664,7 @@
                   {
                       "full_name":  "Z-Siqi/Clash-for-Windows_Chinese",
                       "category":  "vpn",
-                      "note":  "針對已停更的知名代理介面 Clash for Windows (CFW) 的簡體/繁體中文本地化漢化資源與補丁庫。",
+                      "note":  "Clash for Windows 的前漢化版，現在提供改進版本，包含 Mihomo 核心替換與 AnyTLS 等現代協定相容。",
                       "is_classified":  true,
                       "description":  "Clash for Windows 的前汉化版. 现在提供 Clash for Windows 的改进版本, 这包括 Mihomo 核心替换, AnyTLS 等现代协议兼容",
                       "stars":  28680,
@@ -1680,7 +1680,7 @@
                   {
                       "full_name":  "hacksider/Deep-Live-Cam",
                       "category":  "ai",
-                      "note":  "一款極為熱門的實時 AI 換臉（Deepfake）工具，僅需一張目標照片即可在直播、視訊會議中實現動態即時換臉。",
+                      "note":  "一款極為熱門的即時 AI 換臉（Deepfake）工具，僅需一張目標照片即可在直播、視訊會議中實現動態即時換臉。",
                       "is_classified":  true,
                       "description":  "real time face swap and one-click video deepfake with only a single image",
                       "stars":  99333,
@@ -1696,7 +1696,7 @@
                   {
                       "full_name":  "serengil/deepface",
                       "category":  "ai",
-                      "note":  "基於 Python 的輕量級人臉識別與面部屬性分析（包括年齡、性別、情感和種族預測）的混合人工智慧框架。",
+                      "note":  "基於 Python 的輕量級人臉辨識與面部屬性分析（包括年齡、性別、情感和種族預測）的混合人工智慧框架。",
                       "is_classified":  true,
                       "description":  "A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Python",
                       "stars":  23773,
@@ -1712,7 +1712,7 @@
                   {
                       "full_name":  "ptrumpis/snap-camera-server",
                       "category":  "misc",
-                      "note":  "旨在還原與自行架設 Snap Camera 自訂服務器的開源項目，幫助用戶在 Snap 關閉服務後繼續使用各類面部特效濾鏡。",
+                      "note":  "旨在還原與自行架設 Snap Camera 自訂伺服器的開源專案，幫助使用者在 Snap 關閉服務後繼續使用各類面部特效濾鏡。",
                       "is_classified":  true,
                       "description":  "An alternative, self-hosted solution that allows you to continue using Snap Camera with all Snapchat filters after its shutdown on January 25, 2023.",
                       "stars":  593,
@@ -1728,7 +1728,7 @@
                   {
                       "full_name":  "iperov/DeepFaceLive",
                       "category":  "ai",
-                      "note":  "用於 PC 直播和視訊通話的實時、高效能 Deepfake（AI 換臉）完整桌面應用程式。",
+                      "note":  "用於 PC 直播和視訊通話的即時、高效能 Deepfake（AI 換臉）完整桌面應用程式（已封存）。",
                       "is_classified":  true,
                       "description":  "Real-time face swap for PC streaming or video calls",
                       "stars":  31016,
@@ -1744,7 +1744,7 @@
                   {
                       "full_name":  "judasn/Linux-Tutorial",
                       "category":  "learn",
-                      "note":  "專為 Java 開發者與後端工程師撰寫的 Linux 生存指南、運維與核心技術中文教學手冊。",
+                      "note":  "專為 Java 開發者與後端工程師撰寫的 Linux 生存指南、維運與核心技術中文教學手冊。",
                       "is_classified":  true,
                       "description":  "《Java 程序员眼中的 Linux》",
                       "stars":  8712,
@@ -1776,7 +1776,7 @@
                   {
                       "full_name":  "dibingfa/flash-linux0.11-talk",
                       "category":  "learn",
-                      "note":  "以極其生動、圖文並茂、說故事的方式逐行解讀 Linux 0.11 早期核心源碼的硬核教學專案。",
+                      "note":  "以極其生動、圖文並茂、說故事的方式逐行解讀 Linux 0.11 早期核心原始碼的硬核教學專案。",
                       "is_classified":  true,
                       "description":  "你管这破玩意叫操作系统源码 — 像小说一样品读 Linux 0.11 核心代码",
                       "stars":  22741,
@@ -1824,7 +1824,7 @@
                   {
                       "full_name":  "Sycnex/Windows10Debloater",
                       "category":  "winopt",
-                      "note":  "專為 Windows 10/11 設計的 PowerShell 指令碼，用於一鍵刪除系統自帶贅餘預裝軟體（Bloatware）、停用 Cortana 與特定數據追蹤。",
+                      "note":  "專為 Windows 10/11 設計的 PowerShell 指令碼，用於一鍵刪除系統自帶贅餘預裝軟體（Bloatware）、停用 Cortana 與特定資料追蹤（已封存）。",
                       "is_classified":  true,
                       "description":  "Script to remove Windows 10 bloatware.",
                       "stars":  18790,
@@ -1856,7 +1856,7 @@
                   {
                       "full_name":  "python/cpython",
                       "category":  "devtool",
-                      "note":  "Python 程式語言官方預設的、最廣泛使用的 C 語言核心實現（CPython）之源碼庫。",
+                      "note":  "Python 程式語言官方預設的、最廣泛使用的 C 語言核心實現（CPython）之原始碼庫。",
                       "is_classified":  true,
                       "description":  "The Python programming language",
                       "stars":  78027,
@@ -1952,7 +1952,7 @@
                   {
                       "full_name":  "doocs/advanced-java",
                       "category":  "learn",
-                      "note":  "高級 Java 工程師進階架構知識點指南，核心內容涵蓋高並發、分佈式系統、高可用、微服務與巨量資料。",
+                      "note":  "高級 Java 工程師進階架構知識點指南，核心內容涵蓋高併發、分散式系統、高可用、微服務與巨量資料。",
                       "is_classified":  true,
                       "description":  "😮 Core Interview Questions \u0026 Answers For Experienced Java(Backend) Developers | 互联网 Java 工程师进阶知识完全扫盲：涵盖高并发、分布式、高可用、微服务、海量数据处理等领域知识",
                       "stars":  79206,
@@ -1968,7 +1968,7 @@
                   {
                       "full_name":  "open-webui/open-webui",
                       "category":  "ai",
-                      "note":  "目前功能最強大、界面完美模仿 ChatGPT 且完全可離線與自託管的大型語言模型（LLM）Web UI（原名 Ollama WebUI）。",
+                      "note":  "目前功能最強大、介面完美模仿 ChatGPT 且完全可離線與自託管的大型語言模型（LLM）Web UI（原名 Ollama WebUI）。",
                       "is_classified":  true,
                       "description":  "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
                       "stars":  160379,
@@ -2016,7 +2016,7 @@
                   {
                       "full_name":  "shadcn-ui/ui",
                       "category":  "devtool",
-                      "note":  "現代前端極受歡迎的 React UI 組件庫，基於 Radix UI 和 Tailwind CSS，不以 npm 包形式安裝，而是直接複製代碼到專案中。",
+                      "note":  "現代前端極受歡迎的 React UI 組件庫，基於 Radix UI 和 Tailwind CSS，不以 npm 包形式安裝，而是直接複製程式碼到專案中。",
                       "is_classified":  true,
                       "description":  "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
                       "stars":  130081,
@@ -2128,7 +2128,7 @@
                   {
                       "full_name":  "iptv-org/iptv",
                       "category":  "misc",
-                      "note":  "全球最大的公開 IPTV 直播源蒐集專案，匯集了來自世界各地的免費、公開且合法的網路電視頻道連結。",
+                      "note":  "蒐集全球各地公開可取得的 IPTV 頻道連結的專案。",
                       "is_classified":  true,
                       "description":  "Collection of publicly available IPTV channels from all over the world",
                       "stars":  145958,
@@ -2176,7 +2176,7 @@
                   {
                       "full_name":  "521xueweihan/HelloGitHub",
                       "category":  "learn",
-                      "note":  "專門分享 GitHub 上有趣、入門級、適合學習與實作的開源項目月刊與社群引導。",
+                      "note":  "專門分享 GitHub 上有趣、入門級、適合學習與實作的開源專案月刊與社群引導。",
                       "is_classified":  true,
                       "description":  ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
                       "stars":  193414,
@@ -2208,7 +2208,7 @@
                   {
                       "full_name":  "massgravel/Microsoft-Activation-Scripts",
                       "category":  "winopt",
-                      "note":  "支援 Windows 和 Office 的開源、安全且不帶任何木馬的 Microsoft 腳本激活工具（MAS），支援 HWID / Ohook 激活。",
+                      "note":  "開源的 Windows 與 Office 啟用腳本（MAS），支援 HWID、Ohook、TSforge 與線上 KMS 等啟用方式。",
                       "is_classified":  true,
                       "description":  "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
                       "stars":  202301,
@@ -2256,7 +2256,7 @@
                   {
                       "full_name":  "golang/go",
                       "category":  "devtool",
-                      "note":  "Go 程式語言的官方開源編譯器、工具鏈、標準庫以及核心源碼。",
+                      "note":  "Go 程式語言的官方開源編譯器、工具鏈、標準庫以及核心原始碼。",
                       "is_classified":  true,
                       "description":  "The Go programming language",
                       "stars":  139519,
@@ -2320,7 +2320,7 @@
                   {
                       "full_name":  "Snailclimb/JavaGuide",
                       "category":  "learn",
-                      "note":  "「Java學習 + 面試指南」：一份涵蓋 Java 基礎、核心框架、分佈式微服務、數據庫與架構的面試複習筆記。",
+                      "note":  "「Java學習 + 面試指南」：一份涵蓋 Java 基礎、核心框架、分散式微服務、資料庫與架構的面試複習筆記。",
                       "is_classified":  true,
                       "description":  "Java 面试 \u0026 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
                       "stars":  159809,
@@ -2400,7 +2400,7 @@
                   {
                       "full_name":  "CyC2018/CS-Notes",
                       "category":  "learn",
-                      "note":  "技術面試與考研筆記，內容包含通用演算法、作業系統、網路原理、數據庫與常見面試設計題。",
+                      "note":  "技術面試與考研筆記，內容包含通用演算法、作業系統、網路原理、資料庫與常見面試設計題。",
                       "is_classified":  true,
                       "description":  ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
                       "stars":  186670,
@@ -2416,7 +2416,7 @@
                   {
                       "full_name":  "torvalds/linux",
                       "category":  "devtool",
-                      "note":  "由 Linus Torvalds 親自維護的 Linux 作業系統內核（Kernel）官方開源 Git 儲存庫。",
+                      "note":  "由 Linus Torvalds 親自維護的 Linux 作業系統核心（Kernel）官方開源 Git 儲存庫。",
                       "is_classified":  true,
                       "description":  "Linux kernel source tree",
                       "stars":  257354,
@@ -2432,7 +2432,7 @@
                   {
                       "full_name":  "trekhleb/javascript-algorithms",
                       "category":  "learn",
-                      "note":  "使用 JavaScript 程式語言實現的各類經典數據結構與演算法，並為每個算法配備詳細的動態圖解說明。",
+                      "note":  "使用 JavaScript 程式語言實現的各類經典資料結構與演算法，並為每個演算法配備詳細的動態圖解說明。",
                       "is_classified":  true,
                       "description":  "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
                       "stars":  196757,
@@ -2448,7 +2448,7 @@
                   {
                       "full_name":  "TheAlgorithms/Python",
                       "category":  "learn",
-                      "note":  "使用 Python 語言實現的所有常見、經典算法集合（涵蓋排序、搜尋、機器學習等），專門用於教學與研究。",
+                      "note":  "使用 Python 語言實現的所有常見、經典演算法集合（涵蓋排序、搜尋、機器學習等），專門用於教學與研究。",
                       "is_classified":  true,
                       "description":  "All Algorithms implemented in Python",
                       "stars":  226671,
@@ -2480,7 +2480,7 @@
                   {
                       "full_name":  "practical-tutorials/project-based-learning",
                       "category":  "learn",
-                      "note":  "精選的「專案導向」編程教學列表，引導開發者通過從零動手寫出一個特定專案來徹底學會一門技術。",
+                      "note":  "精選的「專案導向」程式設計教學列表，引導開發者通過從零動手寫出一個特定專案來徹底學會一門技術。",
                       "is_classified":  true,
                       "description":  "Curated list of project-based tutorials",
                       "stars":  291118,
@@ -2512,7 +2512,7 @@
                   {
                       "full_name":  "996icu/996.ICU",
                       "category":  "misc",
-                      "note":  "在 GitHub 上發起的反對中國互聯網公司非法人道 996 工作制（早9點到晚9點，每週6天）的開源維權與倡議運動專案。",
+                      "note":  "在 GitHub 上發起、反對中國網路公司實施 996 工作制（早 9 點到晚 9 點，每週 6 天）的倡議專案。",
                       "is_classified":  true,
                       "description":  "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
                       "stars":  277241,
@@ -2528,7 +2528,7 @@
                   {
                       "full_name":  "donnemartin/system-design-primer",
                       "category":  "learn",
-                      "note":  "全球最頂級的大型分佈式系統設計與架構面試指南，內含豐富的架構圖、權衡分析與演練。",
+                      "note":  "全球最頂級的大型分散式系統設計與架構面試指南，內含豐富的架構圖、權衡分析與演練。",
                       "is_classified":  true,
                       "description":  "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
                       "stars":  379516,
@@ -2544,7 +2544,7 @@
                   {
                       "full_name":  "nilbuild/developer-roadmap",
                       "category":  "learn",
-                      "note":  "針對前端、後端、運維、AI 等各個方向軟體開發人員的職涯發展與必備技術學習路線圖（Roadmap）。",
+                      "note":  "針對前端、後端、維運、AI 等各個方向軟體開發人員的職涯發展與必備技術學習路線圖（Roadmap）。",
                       "is_classified":  true,
                       "description":  "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
                       "stars":  373413,
@@ -2576,7 +2576,7 @@
                   {
                       "full_name":  "public-apis/public-apis",
                       "category":  "learn",
-                      "note":  "手動收集並分類的全球公開、免費的 Web API 列表，非常適合在開發練習專案時尋找第三方數據源。",
+                      "note":  "手動收集並分類的全球公開、免費的 Web API 列表，非常適合在開發練習專案時尋找第三方資料源。",
                       "is_classified":  true,
                       "description":  "A collective list of free APIs",
                       "stars":  503317,
@@ -2624,7 +2624,7 @@
                   {
                       "full_name":  "EbookFoundation/free-programming-books",
                       "category":  "learn",
-                      "note":  "網路上各語種免費編程、技術書籍、技術博客與學術資源的多語言精選目錄（由書籍基金會維護）。",
+                      "note":  "網路上各語種免費程式設計、技術書籍、技術博客與學術資源的多語言精選目錄（由書籍基金會維護）。",
                       "is_classified":  true,
                       "description":  ":books: Freely available programming books",
                       "stars":  403344,
@@ -2640,7 +2640,7 @@
                   {
                       "full_name":  "freeCodeCamp/freeCodeCamp",
                       "category":  "learn",
-                      "note":  "知名免費線上程式設計與前端、數據科學學習平台之開源課程與交互式代碼庫。",
+                      "note":  "知名免費線上程式設計與前端、資料科學學習平台之開源課程與互動式程式碼庫。",
                       "is_classified":  true,
                       "description":  "freeCodeCamp.org\u0027s open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                       "stars":  459989,
@@ -2672,7 +2672,7 @@
                   {
                       "full_name":  "AaronFeng753/Waifu2x-Extension-GUI",
                       "category":  "download",
-                      "note":  "基於深度卷積神經網絡的動漫圖像/影片/GIF 無損放大與降噪的圖形化工具（基於 Waifu2x 核心增強）。",
+                      "note":  "基於深度卷積神經網路的動漫圖像/影片/GIF 無損放大與降噪的圖形化工具（基於 Waifu2x 核心增強）。",
                       "is_classified":  true,
                       "description":  "Video, Image and GIF upscale/enlarge(Super-Resolution) and Video frame interpolation. Achieved with Waifu2x,  Real-ESRGAN, Real-CUGAN, RTX Video Super Resolution VSR, SRMD, RealSR, Anime4K, RIFE, IFRNet, CAIN, DAIN,  and ACNet.",
                       "stars":  17300,
@@ -2688,7 +2688,7 @@
                   {
                       "full_name":  "NickvisionApps/Parabolic",
                       "category":  "download",
-                      "note":  "基於 yt-dlp 核心、擁有極其美觀和現代化 GUI 界面的 Linux 与 Windows 多功能影音下載客戶端。",
+                      "note":  "基於 yt-dlp 核心、擁有極其美觀和現代化 GUI 介面的 Linux 與 Windows 多功能影音下載客戶端。",
                       "is_classified":  true,
                       "description":  "Download web video and audio",
                       "stars":  7899,
@@ -2704,7 +2704,7 @@
                   {
                       "full_name":  "deepseek-ai/DeepSeek-Coder",
                       "category":  "ai",
-                      "note":  "杭州深度求索（DeepSeek）推出的開源高性能程式碼生成、補全、除錯與推理的大語言模型程式碼庫。",
+                      "note":  "杭州深度求索（DeepSeek）推出的開源高效能程式碼生成、補全、除錯與推理的大語言模型程式碼庫。",
                       "is_classified":  true,
                       "description":  "DeepSeek Coder: Let the Code Write Itself",
                       "stars":  24418,
@@ -2736,7 +2736,7 @@
                   {
                       "full_name":  "deepseek-ai/DeepSeek-V3",
                       "category":  "ai",
-                      "note":  "杭州深度求索（DeepSeek）推出的萬億參數（671B）開源混合專家（MoE）大型語言模型的核心源碼與權重資源。",
+                      "note":  "杭州深度求索（DeepSeek）推出的 6710 億參數（671B）開源混合專家（MoE）大型語言模型的核心原始碼與權重資源。",
                       "is_classified":  true,
                       "description":  null,
                       "stars":  104980,
@@ -2768,7 +2768,7 @@
                   {
                       "full_name":  "besuper/TwitchNoSub",
                       "category":  "twitch",
-                      "note":  "瀏覽器擴充功能/用戶端腳本，旨在解決或微調 Twitch 直播間特定付費訂閱功能限制與優化觀看體驗。",
+                      "note":  "用來在 Twitch 觀看訂閱者限定（sub only）VOD 的瀏覽器擴充功能。",
                       "is_classified":  true,
                       "description":  "An extension to watch sub only VOD on Twitch",
                       "stars":  2867,
@@ -2800,7 +2800,7 @@
                   {
                       "full_name":  "wang987742/fanmingming",
                       "category":  "misc",
-                      "note":  "個人維護的高質量公開 IPTV 直播源、自建 EPG 電子節目單與相關網路流媒體配置。",
+                      "note":  "個人維護的高品質公開 IPTV 直播源、自建 EPG 電子節目單與相關網路串流媒體配置。",
                       "is_classified":  true,
                       "description":  null,
                       "stars":  683,
@@ -2848,7 +2848,7 @@
                   {
                       "full_name":  "pixeltris/TwitchAdSolutions",
                       "category":  "twitch",
-                      "note":  "旨在繞過與封鎖 Twitch 平台內嵌視訊廣告（Ad-block）的各類前端用戶端與播放器層面解決方案集合。",
+                      "note":  "旨在繞過與封鎖 Twitch 平台內嵌視訊廣告（Ad-block）的各類前端用戶端與播放器層面解決方案集合（已封存）。",
                       "is_classified":  true,
                       "description":  null,
                       "stars":  11284,
@@ -2880,7 +2880,7 @@
                   {
                       "full_name":  "huggingface/transformers.js",
                       "category":  "ai",
-                      "note":  "Hugging Face 官方庫，允許直接在用戶的網頁瀏覽器中運行預訓練的轉換器（Transformers）機器學習模型，100% 離線。",
+                      "note":  "Hugging Face 官方庫，允許直接在使用者的網頁瀏覽器中運行預訓練的轉換器（Transformers）機器學習模型，100% 離線。",
                       "is_classified":  true,
                       "description":  "State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!",
                       "stars":  16481,
@@ -2928,7 +2928,7 @@
                   {
                       "full_name":  "ossrs/srs",
                       "category":  "media",
-                      "note":  "高效能、工業級、簡單且高效率的音視頻流媒體集群伺服器（SRS），廣泛應用於網際網路直播與視訊通訊領域。",
+                      "note":  "高效能、工業級、簡單且高效率的影音串流媒體集群伺服器（SRS），廣泛應用於網際網路直播與視訊通訊領域。",
                       "is_classified":  true,
                       "description":  "SRS is a simple, high-performance, AI-driven real-time media server supporting RTMP, WebRTC, HLS, HTTP-FLV, HTTP-TS, SRT, MPEG-DASH, and GB28181, with codec support for H.264, H.265, AV1, VP9, AAC, Opus, and G.711.",
                       "stars":  29487,
@@ -2944,7 +2944,7 @@
                   {
                       "full_name":  "IgorMundstein/WinMemoryCleaner",
                       "category":  "winopt",
-                      "note":  "適用於 Windows 系統的輕量級、安全且高效率的開源內存（RAM）清理與記憶體優化釋放工具。",
+                      "note":  "適用於 Windows 系統的輕量級、安全且高效率的開源記憶體（RAM）清理與記憶體優化釋放工具。",
                       "is_classified":  true,
                       "description":  "This free RAM cleaner uses native Windows features to optimize memory areas. It\u0027s a compact, portable, and smart application.",
                       "stars":  5477,
@@ -2960,7 +2960,7 @@
                   {
                       "full_name":  "datarhei/restreamer",
                       "category":  "media",
-                      "note":  "內建 Web UI 的多路流媒體路由器與串流管理系統，可將一處視訊源輕鬆接收、封裝並重播推流到多個社群平台。",
+                      "note":  "內建 Web UI 的多路串流媒體路由器與串流管理系統，可將一處視訊源輕鬆接收、封裝並重播推流到多個社群平台。",
                       "is_classified":  true,
                       "description":  "The Restreamer is a complete streaming server solution for self-hosting. It has a visually appealing user interface and no ongoing license costs. Upload your live stream to YouTube, Twitch, Facebook, Vimeo, or other streaming solutions like Wowza. Receive video data from OBS and publish it with the RTMP and SRT server.",
                       "stars":  5259,
@@ -2976,7 +2976,7 @@
                   {
                       "full_name":  "jianchang512/clone-voice",
                       "category":  "ai",
-                      "note":  "基於 AI 的聲音克隆與文字轉語音（TTS）桌面工具，支援多語言，僅需一段簡短音訊即可克隆任何聲音。",
+                      "note":  "基於 AI 的聲音克隆與文字轉語音（TTS）桌面工具，支援多語言，僅需一段簡短音訊即可克隆任何聲音（已封存）。",
                       "is_classified":  true,
                       "description":  "A sound cloning tool with a web interface, using your voice or any sound to record audio / 一个带web界面的声音克隆工具，使用你的音色或任意声音来录制音频",
                       "stars":  8960,
@@ -2992,7 +2992,7 @@
                   {
                       "full_name":  "babysor/MockingBird",
                       "category":  "ai",
-                      "note":  "支持 5 秒語音樣本的即時中文/英文聲音複製（Voice Cloning）與神經網路 TTS 合成系統。",
+                      "note":  "支援 5 秒語音樣本的即時中文/英文聲音複製（Voice Cloning）與神經網路 TTS 合成系統。",
                       "is_classified":  true,
                       "description":  "🚀Clone a voice in 5 seconds to generate arbitrary speech in real-time",
                       "stars":  36852,
@@ -3008,7 +3008,7 @@
                   {
                       "full_name":  "CorentinJ/Real-Time-Voice-Cloning",
                       "category":  "ai",
-                      "note":  "經典實時語音克隆系統的核心深度學習開源實現（基於 SV2TTS 架構），能將靜態語音克隆並朗讀任意文字。",
+                      "note":  "經典即時語音克隆系統的核心深度學習開源實現（基於 SV2TTS 架構），能將靜態語音克隆並朗讀任意文字。",
                       "is_classified":  true,
                       "description":  "Clone a voice in 5 seconds to generate arbitrary speech in real-time",
                       "stars":  60261,
@@ -3056,7 +3056,7 @@
                   {
                       "full_name":  "slimtoolkit/slim",
                       "category":  "devtool",
-                      "note":  "原名 DockerSlim，用於對 Docker 容器鏡像進行静態與動態分析、自動優化和深度瘦身（Minify）的開源工具。",
+                      "note":  "原名 DockerSlim，用於對 Docker 容器映像檔進行靜態與動態分析、自動優化和深度瘦身（Minify）的開源工具。",
                       "is_classified":  true,
                       "description":  "Slim(toolkit): Don\u0027t change anything in your container image and minify it by up to 30x (and for compiled languages even more) making it secure too! (free and open source)",
                       "stars":  23547,
@@ -3072,7 +3072,7 @@
                   {
                       "full_name":  "cypress-io/cypress",
                       "category":  "devtool",
-                      "note":  "現代前端 Web 應用的端到端（E2E）、集成和單元測試自動化框架。",
+                      "note":  "現代前端 Web 應用的端到端（E2E）、整合和單元測試自動化框架。",
                       "is_classified":  true,
                       "description":  "Fast, easy and reliable testing for anything that runs in a browser.",
                       "stars":  51084,
@@ -3104,7 +3104,7 @@
                   {
                       "full_name":  "geekyutao/Inpaint-Anything",
                       "category":  "ai",
-                      "note":  "結合了 Segment Anything 遮罩生成技術與穩定擴散影像修復技術的 AI 智慧图片消除、替換與修圖工具。",
+                      "note":  "結合了 Segment Anything 遮罩生成技術與穩定擴散影像修復技術的 AI 智慧圖片消除、替換與修圖工具。",
                       "is_classified":  true,
                       "description":  "Inpaint anything using Segment Anything and inpainting models.",
                       "stars":  7738,
@@ -3136,7 +3136,7 @@
                   {
                       "full_name":  "HumanAIGC/AnimateAnyone",
                       "category":  "ai",
-                      "note":  "熱門 AI 影片生成框架，能讓一張靜態人物圖像完美跟隨指定的動作視頻（骨架軌跡）進行跳舞或運動。",
+                      "note":  "熱門 AI 影片生成框架，能讓一張靜態人物圖像完美跟隨指定的動作影片（骨架軌跡）進行跳舞或運動。",
                       "is_classified":  true,
                       "description":  "Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation",
                       "stars":  14781,
@@ -3184,7 +3184,7 @@
                   {
                       "full_name":  "streamlabs/desktop",
                       "category":  "obs",
-                      "note":  "基於 OBS Studio 核心代碼構建的 Streamlabs 整合式桌面端直播與錄影優化軟體，內建豐富的動態面板與斗內通知。",
+                      "note":  "基於 OBS Studio 核心程式碼構建的 Streamlabs 整合式桌面端直播與錄影優化軟體，內建豐富的動態面板與斗內通知。",
                       "is_classified":  true,
                       "description":  "Free and open source streaming software built on OBS and Electron.",
                       "stars":  4884,
@@ -3200,7 +3200,7 @@
                   {
                       "full_name":  "LezdCS/irl-link",
                       "category":  "twitch",
-                      "note":  "針對戶外行動直播（IRL）開發的鏈路穩定度監控、位元率即時可視化或多網路聚合輔助工具。",
+                      "note":  "監控戶外直播（IRL）狀態的行動應用程式（已封存）。",
                       "is_classified":  true,
                       "description":  "📱 A mobile application to monitor your IRL stream.",
                       "stars":  57,
@@ -3216,7 +3216,7 @@
                   {
                       "full_name":  "gavofyork/graypaper",
                       "category":  "misc",
-                      "note":  "以太坊共同創辦人 Gavin Wood 博士撰寫的 Polkadot（波卡網路）灰皮書（技術架構與去中心化共識規格說明）。",
+                      "note":  "以太坊共同創辦人 Gavin Wood 撰寫的 JAM 協定正式規格（灰皮書，Gray Paper）；JAM 是 Polkadot 中繼鏈的潛在後繼協定。",
                       "is_classified":  true,
                       "description":  "The JAM Specification",
                       "stars":  202,
@@ -3232,7 +3232,7 @@
                   {
                       "full_name":  "microsoft/winget-pkgs",
                       "category":  "winopt",
-                      "note":  "微軟官方 Windows 軟體包管理器（Winget）的官方公共軟體包源清單與元數據儲存庫。",
+                      "note":  "微軟官方 Windows 軟體包管理器（Winget）的官方公共軟體包源清單與元資料儲存庫。",
                       "is_classified":  true,
                       "description":  "The Microsoft community Windows Package Manager manifest repository",
                       "stars":  11421,
@@ -3248,7 +3248,7 @@
                   {
                       "full_name":  "ramensoftware/windhawk",
                       "category":  "winopt",
-                      "note":  "Windows 系統底層客製化與修改核心，允許開發者與用戶編寫、下載和安全安裝各式各樣的 OS 微調與增強模組（Mod）。",
+                      "note":  "Windows 系統底層客製化與修改核心，允許開發者與使用者編寫、下載和安全安裝各式各樣的 OS 微調與增強模組（Mod）。",
                       "is_classified":  true,
                       "description":  "The customization marketplace for Windows and programs. Customize the taskbar, Start menu, File Explorer and more.",
                       "stars":  10334,
@@ -3328,7 +3328,7 @@
                   {
                       "full_name":  "Asabeneh/30-Days-Of-Python",
                       "category":  "learn",
-                      "note":  "「30天學會 Python」的高品質、全面性、帶有大量練習題的開源編程實戰課程。",
+                      "note":  "「30天學會 Python」的高品質、全面性、帶有大量練習題的開源程式設計實戰課程。",
                       "is_classified":  true,
                       "description":  "The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 days. Follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw",
                       "stars":  80253,
@@ -3376,7 +3376,7 @@
                   {
                       "full_name":  "memstechtips/UnattendedWinstall",
                       "category":  "winopt",
-                      "note":  "用於自動化生成和客製化 Windows 無人值守（Unattended）自動安裝配置文件（Answer File）的開源工具。",
+                      "note":  "用於自動化生成和客製化 Windows 無人值守（Unattended）自動安裝設定檔（Answer File）的開源工具。",
                       "is_classified":  true,
                       "description":  "Personalized Unattended Answer Files that helps automatically debloat and customize Windows 10 \u0026 11 during the installation process.",
                       "stars":  6043,
@@ -3552,7 +3552,7 @@
                   {
                       "full_name":  "blueedgetechno/win11React",
                       "category":  "misc",
-                      "note":  "使用 React、Tailwind CSS 等現代前端技術，在網頁上 1:1 完美模擬並重現 Windows 11 桌面與 UI 系統的開源專案。",
+                      "note":  "使用 React、Tailwind CSS 等現代前端技術，在網頁上 1:1 完美模擬並重現 Windows 11 桌面與 UI 系統的開源專案（已封存）。",
                       "is_classified":  true,
                       "description":  "Windows 11 in React 💻🌈⚡",
                       "stars":  9651,
@@ -3568,7 +3568,7 @@
                   {
                       "full_name":  "TGSAN/CMWTAT_Digital_Edition",
                       "category":  "winopt",
-                      "note":  "雲萌 Windows 10/11 數位權利激活工具，基於微軟官方機制開發的開源 Windows 數位授權激活神器。",
+                      "note":  "雲萌 Windows 10/11 數位權利啟用工具，基於微軟官方機制開發的開源 Windows 數位授權啟用神器。",
                       "is_classified":  true,
                       "description":  "CloudMoe Windows 10/11 Activation Toolkit get digital license, the best open source Win 10/11 activator in GitHub. GitHub 上最棒的开源 Win10/Win11 数字权利（数字许可证）激活工具！",
                       "stars":  19803,
@@ -3600,7 +3600,7 @@
                   {
                       "full_name":  "DIYgod/DPlayer",
                       "category":  "devtool",
-                      "note":  "國產、精美、效能極佳且支援即時彈幕（Danmaku）播放的 HTML5 開源網頁視頻播放器。",
+                      "note":  "精美、效能極佳且支援即時彈幕（Danmaku）播放的 HTML5 開源網頁影片播放器。",
                       "is_classified":  true,
                       "description":  ":lollipop: Wow, such a lovely HTML5 danmaku video player",
                       "stars":  16563,
@@ -3616,7 +3616,7 @@
                   {
                       "full_name":  "bilibili/DanmakuFlameMaster",
                       "category":  "devtool",
-                      "note":  "嗶哩嗶哩（Bilibili）官方開源的 Android 平台高性能、低記憶體佔用彈幕渲染引擎框架（烈焰彈幕使）。",
+                      "note":  "嗶哩嗶哩（Bilibili）官方開源的 Android 平台高效能、低記憶體佔用彈幕渲染引擎框架（烈焰彈幕使）。",
                       "is_classified":  true,
                       "description":  "Android开源弹幕引擎·烈焰弹幕使 ～",
                       "stars":  9604,
@@ -3648,7 +3648,7 @@
                   {
                       "full_name":  "streamlink/windows-builds",
                       "category":  "twitch",
-                      "note":  "命令列流媒體解析核心工具 Streamlink 在 Windows 平台上的自動化與手動預編譯二進位發布。",
+                      "note":  "命令列串流媒體解析核心工具 Streamlink 在 Windows 平台上的自動化與手動預編譯二進位發布。",
                       "is_classified":  true,
                       "description":  "Windows installer and portable archive builds for Streamlink.",
                       "stars":  365,
@@ -3664,7 +3664,7 @@
                   {
                       "full_name":  "streamlink/streamlink",
                       "category":  "twitch",
-                      "note":  "強大的命令列流媒體提取工具，能直接解析 Twitch、YouTube 等平台的直播或視訊網址，並將原生串流載入到本地高效能播放器（如 mpv、VLC）中觀看。",
+                      "note":  "強大的命令列串流媒體提取工具，能直接解析 Twitch、YouTube 等平台的直播或視訊網址，並將原生串流載入到本地高效能播放器（如 mpv、VLC）中觀看。",
                       "is_classified":  true,
                       "description":  "Streamlink is a CLI utility which pipes video streams from various services into a video player",
                       "stars":  12033,
@@ -3728,7 +3728,7 @@
                   {
                       "full_name":  "flutter/flutter",
                       "category":  "devtool",
-                      "note":  "Google 開源的跨平台 UI 框架，允許開發者從單一程式碼庫構建高性能、原生外觀的 App（支援 iOS、Android、Web、Desktop）。",
+                      "note":  "Google 開源的跨平台 UI 框架，允許開發者從單一程式碼庫構建高效能、原生外觀的 App（支援 iOS、Android、Web、Desktop）。",
                       "is_classified":  true,
                       "description":  "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
                       "stars":  181644,
@@ -3760,7 +3760,7 @@
                   {
                       "full_name":  "loopy750/SRT-Stats-Monitor",
                       "category":  "media",
-                      "note":  "專為直播主設計的 SRT（安全可靠傳輸）串流狀態、即時位元率與網路丟包率圖形化實時監控工具。",
+                      "note":  "專為直播主設計的 SRT（安全可靠傳輸）串流狀態、即時位元率與網路丟包率圖形化即時監控工具。",
                       "is_classified":  true,
                       "description":  "Loopy SRT Stats Monitor. Monitors your OBS SRT, SLS, BELABOX, RESTREAMER, RIST, \u0026 NGINX connection/s and switches OBS scene on a failed connection. Ideal for IRL/live streaming.",
                       "stars":  179,
@@ -3776,7 +3776,7 @@
                   {
                       "full_name":  "Edward-Wu/srt-live-server",
                       "category":  "media",
-                      "note":  "基於 SRT 協定的超低延遲直播流媒體伺服器實現（SLS, SRT Live Server）。",
+                      "note":  "基於 SRT 協定的超低延遲直播串流媒體伺服器實現（SLS, SRT Live Server）。",
                       "is_classified":  true,
                       "description":  "srt live server for low latency ",
                       "stars":  692,
@@ -3808,7 +3808,7 @@
                   {
                       "full_name":  "harlanc/xiu",
                       "category":  "media",
-                      "note":  "使用 Rust 語言編寫的高效能流媒體伺服器，支援 RTMP、HLS、HTTP-FLV 等傳統與現代串流協定。",
+                      "note":  "使用 Rust 語言編寫的高效能串流媒體伺服器，支援 RTMP、HLS、HTTP-FLV 等傳統與現代串流協定。",
                       "is_classified":  true,
                       "description":  " A simple,high performance and secure live media server in pure Rust (SRT/RTMP[cluster]/RTSP/WebRTC[whip/whep]/HTTP-FLV/HLS).🦀",
                       "stars":  2346,
@@ -3823,8 +3823,8 @@
                   },
                   {
                       "full_name":  "muxable/rtkit",
-                      "category":  "media",
-                      "note":  "針對即時視訊串流與互動式多媒體設計的低延遲 WebRTC 架構與開發工具包。",
+                      "category":  "obs",
+                      "note":  "不需設定 obs-websocket 即可遠端控制 OBS 的工具（RealtimeKit）。",
                       "is_classified":  true,
                       "description":  "Control OBS remotely without setting up obs-websocket!",
                       "stars":  13,
@@ -3839,8 +3839,8 @@
                   },
                   {
                       "full_name":  "muxable/rtirl-obs",
-                      "category":  "media",
-                      "note":  "結合即時超低延遲網絡傳輸和 OBS Studio 遠端控制的專案，專門優化戶外 IRL 直播主的多路斷線保護切換。",
+                      "category":  "obs",
+                      "note":  "RealtimeIRL 的直播疊加層（Overlays），把網址加入 OBS 的瀏覽器來源（Browser Source）即可使用，內含 Mapbox 地圖樣式。",
                       "is_classified":  true,
                       "description":  null,
                       "stars":  37,
@@ -3856,7 +3856,7 @@
                   {
                       "full_name":  "muxable/rtchat",
                       "category":  "twitch",
-                      "note":  "輕量級、實時跨平台的直播聊天彈幕聚合獲取庫，可同時獲取多個平台的聊天數據。",
+                      "note":  "為戶外直播（IRL）直播主設計的聊天室應用程式（RealtimeChat），以 Flutter 開發，支援 Android 與 iOS。",
                       "is_classified":  true,
                       "description":  "A chat app for IRL streamers.",
                       "stars":  49,
@@ -3936,7 +3936,7 @@
                   {
                       "full_name":  "krahets/hello-algo",
                       "category":  "learn",
-                      "note":  "《Hello 算法》：一本深受好評的動畫圖解、能看懂的資料結構與演算法入門開源電子書。",
+                      "note":  "《Hello 演算法》：一本深受好評的動畫圖解、能看懂的資料結構與演算法入門開源電子書。",
                       "is_classified":  true,
                       "description":  "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
                       "stars":  133138,
@@ -3968,7 +3968,7 @@
                   {
                       "full_name":  "b3ck/server-bitrate-html",
                       "category":  "media",
-                      "note":  "基於 HTML/JavaScript 的流媒體伺服器即時位元率與直播通訊狀態視覺化 Web 儀表板。",
+                      "note":  "基於 HTML/JavaScript 的串流媒體伺服器即時位元率與直播通訊狀態視覺化 Web 儀表板。",
                       "is_classified":  true,
                       "description":  "Simple HTML / Javascript webpage that shows current bitrate of desired NGINX/NMS RTMP \u0026 DOCKER-SLS-SRT servers.",
                       "stars":  26,
@@ -4016,7 +4016,7 @@
                   {
                       "full_name":  "bluenviron/mediamtx",
                       "category":  "media",
-                      "note":  "原名 rtsp-simple-server，是一個即插即用、超高效能的零依賴開源流媒體伺服器，完美支援 RTSP、RTMP、WebRTC、SRT 等。",
+                      "note":  "原名 rtsp-simple-server，是一個即插即用、超高效能的零依賴開源串流媒體伺服器，完美支援 RTSP、RTMP、WebRTC、SRT 等。",
                       "is_classified":  true,
                       "description":  "Ready-to-use Media-over-QUIC / SRT / WebRTC / RTSP / RTMP / LL-HLS / MPEG-TS / RTP live media server and media proxy that allows to read, publish, proxy, record and playback real-time video and audio streams.",
                       "stars":  20851,
@@ -4112,7 +4112,7 @@
                   {
                       "full_name":  "DistroAV/DistroAV",
                       "category":  "obs",
-                      "note":  "原名 OBS-NDI，是 OBS Studio 的 NewTek NDI 插件，允許在區域網路（LAN）內無損、超低延遲地傳輸音視頻畫面。",
+                      "note":  "原名 OBS-NDI，是 OBS Studio 的 NewTek NDI 插件，允許在區域網路（LAN）內無損、超低延遲地傳輸影音畫面。",
                       "is_classified":  true,
                       "description":  "DistroAV (formerly OBS-NDI): NDI integration for OBS Studio",
                       "stars":  4651,
@@ -4128,7 +4128,7 @@
                   {
                       "full_name":  "illuspas/Node-Media-Server",
                       "category":  "media",
-                      "note":  "基於 Node.js 實現的輕量級、易於二次開發的 RTMP / HTTP-FLV / HLS / DASH 流媒體伺服器。",
+                      "note":  "基於 Node.js 實現的輕量級、易於二次開發的 RTMP / HTTP-FLV / HLS / DASH 串流媒體伺服器。",
                       "is_classified":  true,
                       "description":  "A Node.js implementation of RTMP/HTTP-FLV Media Server",
                       "stars":  6244,
@@ -4432,7 +4432,7 @@
                   {
                       "full_name":  "blackmatrix7/ios_rule_script",
                       "category":  "vpn",
-                      "note":  "彙整分流規則、重寫規則及腳本，適用於 Shadowrocket、Quantumult X、Surge 等 iOS 代理工具。",
+                      "note":  "彙整分流規則、重寫規則及腳本，適用於 Shadowrocket、Quantumult X、Surge 等 iOS 代理工具（已封存）。",
                       "is_classified":  true,
                       "description":  "分流规则、重写写规则及脚本。",
                       "stars":  28798,
